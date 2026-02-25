@@ -1,0 +1,5 @@
+{
+  "name": "India AI helpful teaching",
+  "description": "A smart AI assistant designed to help you learn English through real-time voice conversations, daily lessons, and deep grammatical analysis.",
+  "requestFramePermissions": ["microphone"]
+}
